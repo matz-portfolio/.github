@@ -16,9 +16,16 @@ The project includes public lesson browsing, protected admin/teacher lesson mana
 
 ### Impact Calculator
 
-React-based impact calculator developed as a B-level thesis and volunteer project for One for the World.
+Impact Calculator is a React-based web tool developed as a B-level thesis and volunteer project for One for the World.
 
+The tool helps users explore the estimated impact of charitable giving through an interactive, user-facing calculator. It includes donation allocation logic, responsive interface design, donation sliders, live impact summaries, currency support, and age/lifetime-based estimate flows.
+
+The project was later published on One for the World’s website as part of their pledge and effective giving experience.
+
+* Live site: https://1fortheworld.org/impact-calculator
 * Source code: https://github.com/matz-portfolio/impact-calculator
+* Status: Published / portfolio project
+
 
 ## Main Technologies
 
